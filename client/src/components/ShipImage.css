@@ -1,0 +1,19 @@
+.ship-image-box {
+  position: absolute;
+  top: var(--ship-top);
+  left: var(--ship-left);
+  width: var(--ship-box-width);
+  height: var(--ship-box-height);
+  pointer-events: none;
+  z-index: 2;
+}
+
+.ship-image-img {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: var(--ship-img-width);
+  height: var(--ship-img-height);
+  object-fit: fill;
+  transform: var(--ship-transform);
+}

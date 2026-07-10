@@ -1,0 +1,10 @@
+.sortable-header {
+  cursor: pointer;
+  user-select: none;
+  white-space: nowrap;
+}
+
+.sort-arrow {
+  display: inline-block;
+  width: 1em;
+}

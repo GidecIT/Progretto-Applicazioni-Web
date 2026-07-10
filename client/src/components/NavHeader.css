@@ -1,0 +1,13 @@
+.nav-header {
+  padding: 0;
+  background: #051C0D;
+}
+
+.nav-header-container {
+  height: 90px;
+}
+
+.nav-header-logo {
+  height: 100%;
+  width: auto;
+}

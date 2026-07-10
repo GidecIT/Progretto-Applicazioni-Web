@@ -1,0 +1,22 @@
+.lottie-effect {
+  position: absolute;
+  width: var(--effect-size);
+  height: var(--effect-size);
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, calc(-50% + var(--effect-offset-y)));
+  pointer-events: none;
+}
+
+.lottie-effect--smoke,
+.lottie-effect--splash {
+  z-index: 3;
+}
+
+.lottie-effect--explosion {
+  z-index: 4;
+}
+
+.lottie-effect--ship-explosion {
+  z-index: 5;
+}

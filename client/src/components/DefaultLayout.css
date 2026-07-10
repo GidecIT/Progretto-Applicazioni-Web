@@ -1,0 +1,22 @@
+.default-layout {
+  margin: 0;
+  padding: 0;
+}
+
+.floating-alert {
+  position: fixed;
+  top: 80px;
+  right: 20px;
+  z-index: 2000;
+  min-width: 280px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.background-wrapper {
+  background-image: var(--bg-image);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: calc(100vh - 56px);
+  overflow: auto;
+}

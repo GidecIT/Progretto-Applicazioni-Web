@@ -1,0 +1,42 @@
+### Login
+POST http://localhost:3001/api/sessions
+Content-Type: application/json
+
+{ "username": "mario", "password": "password123" }
+
+### Crea partita casual
+POST http://localhost:3001/api/games
+Content-Type: application/json
+
+{ "difficulty": "easy" }
+
+
+### Stato partita
+GET http://localhost:3001/api/games/80/result
+
+### Lancia siluro
+POST http://localhost:3001/api/games/2/shots
+Content-Type: application/json
+
+{ "row": 6, "col": 2 }
+
+### Risultato finale
+GET http://localhost:3001/api/games/1/result
+
+### Chi sono
+GET http://localhost:3001/api/sessions/current
+
+### Logout
+DELETE http://localhost:3001/api/sessions/current
+
+### Crea torneo
+POST http://localhost:3001/api/tournaments
+Content-Type: application/json
+
+{ "difficulty": "easy" }
+
+### Info torneo
+GET http://localhost:3001/api/tournaments/8M6QG4
+
+### Statistiche
+GET http://localhost:3001/api/users/1/statistics

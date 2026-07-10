@@ -1,0 +1,18 @@
+.difficulty-card {
+  cursor: pointer;
+  transition: all 0.2s ease;
+  transform: scale(var(--card-scale, 1));
+  background-color: var(--card-bg, white);
+}
+
+.difficulty-card--large {
+  width: 150px;
+}
+
+.difficulty-card--compact {
+  width: 100px;
+}
+
+.difficulty-icon {
+  font-size: 2rem;
+}

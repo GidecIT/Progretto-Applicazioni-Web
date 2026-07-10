@@ -1,0 +1,26 @@
+.error-card {
+  max-width: 420px;
+}
+
+.stat-badge {
+  font-size: 1.1rem;
+  padding: 0.6em 0.8em;
+}
+
+.result-button {
+  font-size: 1.05rem;
+  padding: 0.6em 0.8em;
+}
+
+.popup-container {
+  min-height: 48px;
+}
+
+.board-column {
+  overflow-x: auto;
+  padding-bottom: 8px;
+}
+
+.icon-xl {
+  font-size: 3rem;
+}
